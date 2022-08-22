@@ -1,4 +1,5 @@
 # Using docker
+## Main reason not to be using the "normal" method
 The main reason for me to be putting this method before the "normal" way is that, if your server ever becomes popular and a lot of people start using it, there are gonna be some guys searching for exploits, if anyone of them finds one and uses it against you then your machine will be pwned, while its possible to escape docker, you will be much safer using docker... For now just follow the instruction.
 
 1. [Windows](#winblows)
