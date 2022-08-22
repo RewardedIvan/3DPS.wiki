@@ -37,9 +37,13 @@ Do you have docker installed?
 `apt install docker.io`
 #### Gentoo
 `emerge app-containers/docker`
-#### Any other distro 
+#### Red Hat based (eg. Fedora, OpenSUSE, RedHat Enterprise Linux)
+`yum install docker-ce docker-ce-cli containerd.io` I recommend only for RHEL (RedHat Enterprise Linux)  
+`zypper install docker` for OpenSUSE, Fedora and distros that derive from them
+#### Any other distro
 with a different package manager probably has the docker package,
-I am assuming you know how to install packages if you are using it anyway
+I am assuming you know how to install packages if you are using it anyway,
+also you should let me add it to this list (: (*make an issue*)
 #### No?
 install go and `go install github.com/docker/cli`
 #### MacOS <a name="macosbrew"></a>
