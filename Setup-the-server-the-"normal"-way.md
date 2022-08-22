@@ -25,7 +25,7 @@ Although if things go wrong you should make a help issue, please check the FAQ f
 
 ## Linux <a name="linux"></a>
 
-Do you have golang installed? [No](#installgo), [Yes](#continuew)  
+Do you have golang installed? [No](#installgo), [Yes](#continuel)  
 While installing you should check `add to path`
 
 ### Installing go
