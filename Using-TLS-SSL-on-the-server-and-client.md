@@ -25,7 +25,8 @@ If you have built the image already do `docker stop (container)`, `docker rm (co
 1. Go to the private_server directory
 2. Open 3dps.go with your favorite text editor and scroll down to `//# Listen And Serve`
 3. Remove the `//` before `error := http.ListenAndServeTLS` and put `//` before `error := http.ListenAndServe`, also save & exit
-4. `go run 3dps.go`
-5. All should be fine :D
+4. `openssl req -x509 -nodes -newkey rsa:2048 -keyout TLS.key -out TLS.crt -days 69420 -subj "/C=EA/ST=Planet/L=Earth/O=Global Security/OU=IT Department/CN=3DPS"` openssl should be install by default on every platform
+5. `go run 3dps.go`
+6. All should be fine :D
 
 As always make a help issue if something goes wrong, please look at the FAQ first, unless you know what your doing and absolutely sure it's a bug, then report it as a **bug**
