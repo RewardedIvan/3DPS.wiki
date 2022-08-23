@@ -7,7 +7,8 @@ I told you to read this before making an issue
 4. Realize that this is super unfinished, the only thing that you can do stably is to GET levels
 
 ## Actual not asked questions
-Q: Do I have time?
-A: No, not really. But I prioritize issues and pull requests over anything.
-Q: Can you please resolve an actual problem in the [NOTEs](#notes)
-A: Ummm....
+
+Q: Do I have time?  
+A: No, not really. But I prioritize issues and pull requests over anything.  
+Q: Can you please resolve an actual problem in the [NOTEs](#notes)  
+A: Ummm....  
