@@ -12,6 +12,7 @@
 2. You can compile [dnspy](https://github.com/dnSpy/dnSpy), make sure you have `dotnet`
 ```bash
 git clone --recursive https://github.com/dnSpy/dnSpy.git
+cd dnSpy
 dotnet build
 ```
 
@@ -22,5 +23,6 @@ brew install git
 brew install winetricks
 ```bash
 git clone --recursive https://github.com/dnSpy/dnSpy.git
+cd dnSpy
 dotnet build
 ```
