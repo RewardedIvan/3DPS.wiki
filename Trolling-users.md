@@ -49,5 +49,5 @@ use the [linux instructions](#anywayl) :trollface:
 
 ## How to SQLite3 <a name="howtosqlite"></a>
 to delete level :trollface: use `delete where id = *insertid* from levels;`  
-rip levels :trollface: :skull: `delete where id = * from levels;`  
+rip levels :trollface: :skull: `delete from levels where id;`  
 override levels :trollface: `update levels set data = "*ctrl+v impossible data*" where id = *insertid*;`
