@@ -47,5 +47,5 @@ MacOS is similar to linux (both derive of unix)
 so you can install go [with brew](#macosbrew) or `Precompiled Binaries for Mac OS X (x86)` on the [sqlite download page](https://www.sqlite.org/download.html), 
 use the [linux instructions](#anywayl) :trollface: 
 
-## How to SQLite3
+## How to SQLite3 <a name="howtosqlite"></a>
 to delete level :trollface: use `delete where id = *insertid* from levels`
