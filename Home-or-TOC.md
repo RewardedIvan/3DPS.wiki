@@ -8,5 +8,5 @@ Here your gonna learn how to:
   1 [Using docker](https://github.com/RewardedIvan/3DPS/wiki/Using-TLS-SSL-on-the-server-and-client#docker)  
   2 [The normal way](https://github.com/RewardedIvan/3DPS/wiki/Using-TLS-SSL-on-the-server-and-client#normalway)  
 3. [Hacking 3Dash (modifying the assembly)](https://github.com/RewardedIvan/3DPS/wiki/Hacking-3Dash)  
-4. Troll users
+4. Troll users  
 Please see the [FAQ](https://github.com/RewardedIvan/3DPS/wiki/FAQ)
