@@ -24,7 +24,7 @@ While installing you should check `add to path`
 5. `docker pull golang:alpine`
 6. `docker build . -f ps.dockerfile`  
 if anything fails with the building process, report it as a help issue, please look at the FAQ first, unless you know what your doing and absolutely sure it's a bug, then report it as a **bug**
-7. `docker run (the id of the newly created image)` 
+7. `docker run (the id of the newly created image) -d` 
 8. All should be fine :D
 
 ## Linux <a name="linux"></a>
@@ -59,7 +59,7 @@ use `brew install docker`
 6. `docker pull golang:alpine`
 7. `docker build . -f ps.dockerfile`  
 if anything fails with the building process, report it as a help issue, please look at the FAQ first, unless you know what your doing and absolutely sure it's a bug, then report it as a **bug**
-8. `docker run (the id of the newly created image)` 
+8. `docker run (the id of the newly created image) -d` 
 9. All should be fine :D
 
 ## MacOS <a name="macos"></a>
