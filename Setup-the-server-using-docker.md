@@ -16,7 +16,7 @@ While installing you should check `add to path`
 
 #### Anyway <a name="continuew">
 
-1. Clone this repo or download the [zip](https://github.com/RewardedIvan/3DPS/archive/refs/heads/main.zip)    
+1. Clone this repo or download the [zip](https://github.com/RewardedIvan/3DPS/archive/refs/heads/sqlite3.zip)    
 2. Unzip the zip lmao, if you haven't cloned it    
 3. Go ahead and enter the private_server directory    
 4. Replace the address bar's content to `cmd`
@@ -52,7 +52,7 @@ use `brew install docker`
 
 #### Anyway <a name="continuel">
 
-1. Clone this repo or download the [zip](https://github.com/RewardedIvan/3DPS/archive/refs/heads/main.zip)    
+1. Clone this repo or download the [zip](https://github.com/RewardedIvan/3DPS/archive/refs/heads/sqlite3.zip)    
 2. Unzip the zip lmao, if you haven't cloned it    
 4. Open a terminal and `cd` to the private_server directory
 5. Create the "docker" group and add your self to it, if your package manager doesn't already do that `newgrp docker` or `groupadd docker`, `usermod -aG docker (username)` all of these commands as root, also you need to reboot package manager or not.
