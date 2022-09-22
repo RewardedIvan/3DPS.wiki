@@ -64,6 +64,6 @@ if anything fails with the building process, report it as a help issue, please l
 
 ## MacOS <a name="macos"></a>
 
-MacOS is similar to linux (both derive of unix)  
+MacOS is similar to linux (both are unix-like)  
 so you can install docker [with brew](#macosbrew) or using [docker desktop](https://www.docker.com/products/docker-desktop/)  
 and use the same instructions without the "docker" group part or at least that's what I know  
