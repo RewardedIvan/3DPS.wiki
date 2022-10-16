@@ -1,5 +1,7 @@
 # TODO
 - [ ] Admin Panel and docs for it
+- [ ] File System organization, for example src/ test/ misc/....
+- [ ] Tests (I have some idea of how to implement this)
 
 # TODONE
 - [x] Adding FAQ to the wiki
