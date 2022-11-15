@@ -1,9 +1,9 @@
 ## Experimental warning
-I would recommend you do this, but as of right now it's super unstable and may not even work. I will remove this warning after I get it working.
-1. [On the client](#client)
-2. On the server
-   1. [Using docker](#docker)
-   2. [The "normal" way](#normalway)
+It DOESN'T work LMAO, this page is soon getting removed  
+1. [On the client](#client) // NOTE: here is the problem  
+2. On the server  
+   1. [Using docker](#docker)  
+   2. [The "normal" way](#normalway)  
 
 ## On the client <a name="client"></a>
 1. Enter the "3DPS Client" directory and rename the executable from "3Dash PS" to "3Dash PS TLS"

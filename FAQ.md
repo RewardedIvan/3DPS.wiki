@@ -11,3 +11,5 @@ Q: Do I have time?
 A: No, not really. But I prioritize issues and pull requests over anything.  
 Q: Can you please resolve an actual problem in the [NOTEs](#notes)  
 A: Ummm....  
+Q: When is the next commit?  
+A: Coming soon :\\  

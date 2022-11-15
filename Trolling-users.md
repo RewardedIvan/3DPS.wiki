@@ -29,7 +29,7 @@ For RHEL or any other distro that uses `yum` as it's package manager [diy](#othe
 2. `tar xvfz sqlite-autoconf-3390200.tar.gz`
 3. `cd sqlite-autoconf-3390200`
 4. `./configure`
-5. `make`
+5. `make` // NOTE: This is probably optional
 6. `make install`
 7. Give an upvote this [answer](https://serverfault.com/a/747592)
 Also if your not here from `yum`, then please make a new issue for a new distro, if it has a package manager and sqlite is in the repo
@@ -37,8 +37,9 @@ Also if your not here from `yum`, then please make a new issue for a new distro,
 use `brew install sqlite`
 
 #### Anyway <a name="anywayl"></a>
-1. Open terminal :trollface: 
-2. `sqlite3 levels.db` :trollface: 
+1. Open up a terminal :trollface:  
+2. cd into the db's directory :trollface:  
+2. `sqlite3 levels.db` :trollface:  
 3. [funny moment :trollface:](#howtosqlite)
 
 ## MacOS <a name="macos"></a>

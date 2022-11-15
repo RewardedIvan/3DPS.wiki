@@ -1,7 +1,5 @@
 # Using docker
 ![docker](https://machinelearningmedium.com/assets/images/docker.jpg)
-## Main reason not to be using the "normal" method
-The main reason for me to be putting this method before the "normal" way is that, if your server ever becomes popular and a lot of people start using it, there are gonna be some guys searching for exploits, if anyone of them finds one and uses it against you then your machine will be pwned, while its possible to escape docker (not really on this Dockerfile though, people always find ways...), you will be much safer using docker... For now just follow the instructions.
 
 1. [Windows](#winblows)
 2. [Linux](#linux)
@@ -54,13 +52,12 @@ use `brew install docker`
 
 1. Clone this repo or download the [zip](https://github.com/RewardedIvan/3DPS/archive/refs/heads/sqlite3.zip)    
 2. Unzip the zip lmao, if you haven't cloned it    
-4. Open a terminal and `cd` to the private_server directory
+4. Open a terminal and `cd` to the repo directory
 5. Create the "docker" group and add your self to it, if your package manager doesn't already do that `newgrp docker` or `groupadd docker`, `usermod -aG docker (username)` all of these commands as root, also you need to reboot package manager or not.
-6. `docker pull golang:alpine`
-7. `docker build . -f ps.dockerfile`  
+6. `docker build . -f docker/Dockerfile --tag "3dps"`  
 if anything fails with the building process, report it as a help issue, please look at the FAQ first, unless you know what your doing and absolutely sure it's a bug, then report it as a **bug**
-8. `docker run -p 9991:9991 -d (the id of the newly created image)` 
-9. All should be fine :D
+7. `docker run -d --volume "3dps:/db" -p 9991:9991 3dps`
+8. All should be fine :D
 
 ## MacOS <a name="macos"></a>
 
