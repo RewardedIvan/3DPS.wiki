@@ -81,8 +81,58 @@ remove the brackets and continue it with every object and you get the level data
 ## Path Data
 TODO
 
+## Save Data
+### Saving
+``` csharp
+public static void SaveLevel()
+{
+	SaveSelect.SaveFile(LevelEditor.ExportToLevelObject(), LevelEditor.currentSave);
+}
+```
+This function gives info to this function.
+``` csharp
+public static void SaveFile(Level level, string number)
+	{
+		string path = SaveSelect.GetPath(number);
+		FileStream fileStream;
+		if (File.Exists(path))
+		{
+			fileStream = File.OpenWrite(path);
+		}
+		else
+		{
+			fileStream = File.Create(path);
+		}
+		new BinaryFormatter().Serialize(fileStream, level);
+		fileStream.Close();
+	}
+```
+This function writes to a file using the `BinaryFormatter` class and the `Serialize` method.
+
+### Loading
+``` csharp
+public static Level LoadFile(string number)
+	{
+		string path = SaveSelect.GetPath(number);
+		if (File.Exists(path))
+		{
+			FileStream fileStream = File.OpenRead(path);
+			Level result = (Level)new BinaryFormatter().Deserialize(fileStream);
+			fileStream.Close();
+			return result;
+		}
+		Debug.LogError("File not found");
+		return null;
+	}
+```
+Basically the same thing, just `Deserialize`ing it.
+
+## The real question
+How the fuck do we turn this shit into JSON???  
+Well obviously just use the same class in a diffrent c# app.
+
 ## Camera Data
-```csharp
+``` csharp
 private void RecordArm()
 {
 	float[] array = new float[4];
@@ -125,7 +175,7 @@ public string LevelToJSON(Level level)
 	return JsonUtility.ToJson(level);
 }
 ```
-And gets hand crafted in to a request, also is it just me or did delugedrop forget that the name, author and difficulty is also in the data??
+And gets hand crafted in to a request, also is it just me or did delugedrop forget that the name, author and difficulty is also in the `Level` class??
 ```csharp
 private IEnumerator SetRequest(string uri, string levelName, string levelAuthor, int difficulty, string JSON)
 {
@@ -155,15 +205,3 @@ private IEnumerator SetRequest(string uri, string levelName, string levelAuthor,
 	yield break;
 }
 ```
-
-# Security
-## Vuln i probably foudn
-ok so can i just create mitm proxy, and do something evil 
-![sanitizing user input for the better](https://i.imgur.com/cmp3z6z.png)  
-
-## Havent tested, but
-since no server protec i can attac and make ***IMPOSSIBLE*** lvl
-![IMPOSSIBLE](https://i.imgur.com/SdpRUe8.png)
-
-## New Absolute for 3Dash????
-Ummm, i think yeah unless he kills my work
