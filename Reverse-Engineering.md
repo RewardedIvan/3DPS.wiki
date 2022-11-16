@@ -47,6 +47,44 @@ private void PopulateRecentLevels(string data)
 < #Level Data (in json)  
 
 # Datas
+Pretty much every function mentioned here uses this class
+``` csharp
+public class Level
+{
+	// Token: 0x04000088 RID: 136
+	public string name = "default";
+
+	// Token: 0x04000089 RID: 137
+	public string author = "default";
+
+	// Token: 0x0400008A RID: 138
+	public int difficulty;
+
+	// Token: 0x0400008B RID: 139
+	public int songId;
+
+	// Token: 0x0400008C RID: 140
+	public int songStartTime;
+
+	// Token: 0x0400008D RID: 141
+	public int floorId;
+
+	// Token: 0x0400008E RID: 142
+	public int backgroundId;
+
+	// Token: 0x0400008F RID: 143
+	public int[] startingColor;
+
+	// Token: 0x04000090 RID: 144
+	public int[] levelData;
+
+	// Token: 0x04000091 RID: 145
+	public int[] pathData;
+
+	// Token: 0x04000092 RID: 146
+	public int[] cameraData;
+}
+```
 
 ## Level Data
 ### Just look at the name of the function
