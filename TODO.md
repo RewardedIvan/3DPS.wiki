@@ -11,6 +11,3 @@
 - [x] Actually validate the data sent from the client
 - [x] File System organization
 - [x] Tests
-
-# Mission Impossible
-- [ ] ~~TLS/SSL actually working~~ I believe this is impossible because of unity not being cool with self signed certs or something like that

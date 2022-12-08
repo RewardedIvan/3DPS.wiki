@@ -8,7 +8,7 @@ I told you to read this before making an issue
 ## Actual not asked questions
 
 Q: Do I have time?  
-A: No, not really. But I prioritize issues and pull requests over anything.  
+A: No, not really. But I prioritize issues and pull requests.  
 Q: Can you please resolve an actual problem in the [NOTEs](#notes)  
 A: Ummm....  
 Q: When is the next commit?  
